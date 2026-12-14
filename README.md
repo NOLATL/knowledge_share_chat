@@ -1,6 +1,8 @@
-# Knowledge Share Chat
+# Presales Discovery Engine (Knowledge Share Chat)
 
 **Turn free-form conversations into structured, benchmarked intelligence.**
+
+The story behind it, with screenshots on synthetic data: **[jaredcarollo.com/projects/playbook](https://jaredcarollo.com/projects/playbook)**
 
 An AI interviewer holds a natural, one-question-at-a-time conversation, quietly
 captures every answer as typed data, and feeds a growing cohort analytics layer
