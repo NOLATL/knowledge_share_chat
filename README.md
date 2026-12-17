@@ -252,11 +252,11 @@ ground rules, and the sequenced backlog.
 ```bash
 # Python services (from repo root — uv workspace)
 uv sync
-uv run --package playbook-api uvicorn api.main:app --reload   # http://localhost:8000/health
+uv run --package playbook-api uvicorn api.main:app --reload   # API on port 8000 (health check: /health)
 uv run --package playbook-worker python -m worker.main        # runs and exits 0
 
 # Web
-cd web && pnpm install && pnpm dev                            # http://localhost:3000
+cd web && pnpm install && pnpm dev                            # web app on port 3000
 ```
 
 ### Database & migrations
